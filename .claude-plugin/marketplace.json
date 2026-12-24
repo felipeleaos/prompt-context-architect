@@ -1,0 +1,23 @@
+{
+  "name": "pca-prompt-context-architect",
+  "owner": {
+    "name": "felipeleaos"
+  },
+  "metadata": {
+    "description": "Turns a rough request into a structured prompt, writes conversation handoffs and governs what to remember."
+  },
+  "plugins": [
+    {
+      "name": "pca",
+      "source": "./",
+      "description": "Prompt Context Architect (PCA): Melhora pedidos e gera handoff. Tem hooks em PowerShell que copiam a conversa para uma pasta local antes de compactar",
+      "keywords": [
+        "prompt-engineering",
+        "handoff",
+        "memory",
+        "developer-tools",
+        "powershell"
+      ]
+    }
+  ]
+}

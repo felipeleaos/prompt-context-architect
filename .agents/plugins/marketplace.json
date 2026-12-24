@@ -1,0 +1,20 @@
+{
+  "name": "pca-prompt-context-architect",
+  "interface": {
+    "displayName": "Prompt Context Architect"
+  },
+  "plugins": [
+    {
+      "name": "pca",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

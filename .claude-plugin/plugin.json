@@ -1,0 +1,19 @@
+{
+  "name": "pca",
+  "version": "0.0.1",
+  "description": "Prompt Context Architect (PCA): Melhora pedidos e gera handoff. Tem hooks em PowerShell que copiam a conversa para uma pasta local antes de compactar",
+  "author": {
+    "name": "felipeleaos"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/felipeleaos/pca-prompt-context-architect",
+  "repository": "https://github.com/felipeleaos/pca-prompt-context-architect",
+  "keywords": [
+    "prompt-engineering",
+    "handoff",
+    "memory",
+    "developer-tools",
+    "powershell"
+  ],
+  "displayName": "Prompt Context Architect"
+}
